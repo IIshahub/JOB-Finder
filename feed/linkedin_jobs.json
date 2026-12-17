@@ -1,13 +1,23 @@
 {
-  "updated_at": "2026-12-16T20:58:37+00:00",
+  "updated_at": "2026-12-17T05:36:36+00:00",
   "jobs": [
     {
-      "title": "Front End Developer (React.js, HTML)",
-      "company": "Superworq",
+      "title": "Frontend Developer - Remote",
+      "company": "YO AI Labs",
+      "location": "New York, NY | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/frontend-developer-remote-at-yo-ai-labs-4495004836",
+      "published": "2026-12-09",
+      "snippet": "# Frontend Developer - Remote ## YO AI Labs provided pay range ### Base pay range Role Summary We are seeking experienced Frontend/UI Engineers to create challenging coding tasks based on screenshots, UI mockups, diagrams, and screen recordings, with clear implementation requirements and measurable success criteria. Key Responsibilities Frontend Development, React.js, TypeScript, UI Engineering, GitHub, JavaScript, UI/UX, SVG, Canvas, Coding Evaluation, Technical Documentation. Role Type:ContractorLocation:RemoteEngagement:Project-Based Role Summary [...] - Public GitHub profile with substanti",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Frontend Developer (HTML, CSS, and JS) - Remote",
+      "company": "Torentify",
       "location": "Remote",
-      "url": "https://www.linkedin.com/jobs/view/front-end-developer-react-js-html-at-superworq-4501805453",
+      "url": "https://www.linkedin.com/jobs/view/frontend-developer-html-css-and-js-remote-at-torentify-4503255949",
       "published": "",
-      "snippet": "NetCentrics is seeking a skilled Front-End Developer to support our customer in a 100% remote, full-time capacity, available under either W-2 or 1099 employment",
+      "snippet": "Apply for Frontend Developer (HTML, CSS, and JS) - Remote at Torentify in United States. Full-time Entry level role.",
       "apply_email": "",
       "source": "LinkedIn job"
     },
@@ -32,12 +42,32 @@
       "source": "LinkedIn job"
     },
     {
+      "title": "Front End Developer",
+      "company": "Haystack",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/front-end-developer-at-haystack-4502180173",
+      "published": "",
+      "snippet": "Frontend Developer (Remote) $100,000 - $115,000 5 days ago",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
       "title": "Frontend Developer (React) - Remote Work",
       "company": "BairesDev",
       "location": "Remote",
       "url": "https://www.linkedin.com/jobs/view/frontend-developer-react-remote-work-at-bairesdev-4501233317",
       "published": "",
       "snippet": "As a Frontend Developer specializing in React, you will build and maintain production-grade web applications using TypeScript and modern hooks.",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Frontend Developer",
+      "company": "Talemexa",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/frontend-developer-at-talemexa-4501813815",
+      "published": "",
+      "snippet": "The assignment is a long-term contract opportunity with a remote working arrangement. Frontend Developer (Remote) 7Seventy Recruiting United",
       "apply_email": "",
       "source": "LinkedIn job"
     },
@@ -62,12 +92,12 @@
       "source": "LinkedIn job"
     },
     {
-      "title": "Front End Developer (React.js, Next.js)",
-      "company": "Superworq",
-      "location": "United States | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/front-end-developer-react-js-next-js-at-superworq-4499348030",
-      "published": "2026-12-09",
-      "snippet": "# Front End Developer (React.js, Next.js) ## Sign in to tailor your resume This role involves ownership of the user interface, component architecture, and content operations for a content-rich site comprising more than 80 routes, including document and video libraries. The developer will work across the CI/CD pipeline, ensuring the delivery of accessible, responsive, and standards-compliant pages that adhere to the U.S. Web Design System (USWDS) requirements. [...] Qualifications - Relevant certifications such as Microsoft Azure Developer, GitHub Actions, or accessibility credentials (e.g., Se",
+      "title": "Frontend Web Developer (Astro) - Internship (USA ONLY)",
+      "company": "Park My Ride Llc",
+      "location": "Remote",
+      "url": "https://www.linkedin.com/jobs/view/frontend-web-developer-astro-internship-usa-only-at-park-my-ride-llc-4502190824",
+      "published": "",
+      "snippet": "Applicants MUST reside in the USA and be located in the PST or Central Time Zone. Job Location: Remote. Compensation: $1 (Unpaid Internship /",
       "apply_email": "",
       "source": "LinkedIn job"
     },
@@ -92,16 +122,6 @@
       "source": "LinkedIn job"
     },
     {
-      "title": "Frontend Developer",
-      "company": "Talemexa",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/frontend-developer-at-talemexa-4501813815",
-      "published": "",
-      "snippet": "Apply for Frontend Developer at Talemexa in United States. Full-time Associate role. See responsibilities, qualifications, and similar jobs",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
       "title": "Accessibility Front End Developer",
       "company": "Exemplifi",
       "location": "",
@@ -112,12 +132,582 @@
       "source": "LinkedIn job"
     },
     {
+      "title": "Backend Developer",
+      "company": "AgileGrid Solutions",
+      "location": "United States | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/backend-developer-at-agilegrid-solutions-4501723808",
+      "published": "2026-12-12",
+      "snippet": "# Backend Developer ## Sign in to tailor your resume The team supports areas including live sports, CNN, Cartoon Network, Adult Swim, and inventory ingestion. About The Role Warner Bros. Discovery is seeking a skilled Back-end Developer for a remote, one-year contract assignment, with the possibility of extension or conversion. The position is intended to start August 7, 2026, and offers a maximum hourly rate of $86. You will design, build, and improve backend services, REST APIs, and state-aware workflows, primarily in cloud environments. [...] ## Similar jobs - Backend Engineer - Backend Eng",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
       "title": "Back End Developer-Remote",
       "company": "The E.W. Scripps Company",
       "location": "Madison, WI | LinkedIn Jobs",
       "url": "https://www.linkedin.com/jobs/view/back-end-developer-remote-at-the-e-w-scripps-company-4492060333",
       "published": "2026-11-18",
       "snippet": "# Back End Developer-Remote Back End Developerto join our team and help create and enhance the application software that powers our digital platforms. In this role, you'll work across the full software development lifecycle — from analyzing requirements and designing solutions to coding, testing, and deploying — all while collaborating with teams across the organization to drive meaningful impact at scale.WHAT YOU'LL DO: [...] - Work closely with all departments in a collaborative manner to plan, design, and develop websites and software applications. - Develop, use and assess technical archit",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Backend Developer",
+      "company": "TaskVerse",
+      "location": "United States | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/backend-developer-at-taskverse-4501531465",
+      "published": "",
+      "snippet": "# Backend Developer ## Sign in to tailor your resume About The Company Workada connects skilled professionals with flexible, remote contract opportunities that draw on the work they already know how to do. We collaborate with contributors to create practical learning materials that help AI systems better understand how people use professional software in real-world settings. This role focuses on authentic software development workflows, including coding, testing, debugging, and collaborating through GitHub or GitLab. [...] This is remote contract work that can be scheduled around your availabi",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Backend Developer C#",
+      "company": "Netrolynx AI",
+      "location": "United States | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/backend-developer-c%23-at-netrolynx-ai-4499574378",
+      "published": "2026-12-13",
+      "snippet": "# Backend Developer C\\ Prior experience in artificial intelligence is not required for this opportunity; your software engineering expertise and ability to provide careful, informed input are what matter. About The Role Remotebridge is seeking a Backend C#/.NET Developer for a remote contract position. In this role, you will design, build, and maintain backend services and APIs while applying your software development knowledge to work that helps train and improve AI systems. [...] Qualifications - Ability to work independently, manage competing priorities, and stay organized in a fully remote",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Backend Developer | Remote",
+      "company": "Crossing Hurdles",
+      "location": "United States | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/backend-developer-remote-at-crossing-hurdles-4491817670",
+      "published": "2026-11-18",
+      "snippet": "# Backend Developer / Remote #### Crossing Hurdles United States Be among the first 25 applicants See who Crossing Hurdles has hired for this role Crossing HurdlesUnited States See who Crossing Hurdles has hired for this role ## Crossing Hurdles provided pay range This range is provided by Crossing Hurdles. Your actual pay will be based on your skills and experience — talk with your recruiter to learn more. ### Base pay range $60.00/hr - $110.00/hr [...] - ### Seniority level Associate - ### Employment type Contract - ### Industries Software Development and IT Services and IT Consulting Referr",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Backend Developer - Remote",
+      "company": "Torentify",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/backend-developer-remote-at-torentify-4503265141",
+      "published": "",
+      "snippet": "Apply for Backend Developer - Remote at Torentify in United States. Full-time Entry level role. See responsibilities, qualifications",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Junior Back-End Engineer - Management Solutions (Dominican Republic)",
+      "company": "Truelogic",
+      "location": "United States | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/junior-back-end-engineer-management-solutions-dominican-republic-at-truelogic-4499568707",
+      "published": "2026-12-12",
+      "snippet": "# Junior Back-End Engineer - Management Solutions (Dominican Republic) ## Sign in to tailor your resume - 100% Remote Work: Enjoy the freedom to work from the location that helps you thrive. All it takes is a laptop and a reliable internet connection. - Highly Competitive USD Pay: Earn an excellent, market-leading compensation in USD, that goes beyond typical market offerings. [...] ## Similar jobs - Junior Developer - Backend Engineer - Software Engineer - Junior Backend Engineer - Lead Software Developer - Back End Developer - Software Engineer - Software Engineer - Application Developer - S",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Backend C#/.NET Developer",
+      "company": "Pro Integrate",
+      "location": "Remote",
+      "url": "https://www.linkedin.com/jobs/view/backend-c%23-net-developer-at-pro-integrate-4503049739",
+      "published": "",
+      "snippet": "Ability to work independently in a fully remote setting while managing priorities effectively; Proactive problem-solving skills and a commitment",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Back End Developer",
+      "company": "Remote Hunter",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/back-end-developer-at-remote-hunter-4500959879",
+      "published": "",
+      "snippet": "The BACK END DEVELOPER is responsible for supporting back-end and full-stack software development efforts. The role involves designing, coding,",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Backend Developer",
+      "company": "AgileGrid Solutions",
+      "location": "United States | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/backend-developer-at-agilegrid-solutions-4500808554",
+      "published": "",
+      "snippet": "# Backend Developer #### AgileGrid Solutions United States See who AgileGrid Solutions has hired for this role AgileGrid SolutionsUnited States See who AgileGrid Solutions has hired for this role - ### Seniority level Associate - ### Employment type Full-time - ### Industries [...] Desktop Computing Software Products Referrals increase your chances of interviewing at AgileGrid Solutions by 2x See who you know Get notified about new Back End Developer jobs in United States. Sign in to create job alert [...] ## People also viewed ## Similar jobs - Backend Engineer ### Backend Engineer - Software",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Java Backend Developer",
+      "company": "Torentify",
+      "location": "United States | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/java-backend-developer-at-torentify-4503249924",
+      "published": "",
+      "snippet": "In this role, you will design and build complex, low-latency web services, distributed cloud systems, and real-time data streaming pipelines.",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Full Stack Developer, Mid-level",
+      "company": "Superworq",
+      "location": "United States | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/full-stack-developer-mid-level-at-superworq-4500130603",
+      "published": "2026-12-11",
+      "snippet": "# Full Stack Developer, Mid-level ## Join or sign in to find your next job This is a remote position offering the opportunity to contribute to a critical mission while working alongside a skilled and collaborative agile team. The ideal candidate will design, develop, enhance, debug, and implement software solutions, troubleshoot production issues, and participate in product integration and conversion efforts. The role requires strong technical skills, experience in agile development environments, and the ability to mentor junior developers. [...] - Experience with cloud platforms such as Amazo",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Full Stack Developer",
+      "company": "Remote Leverage",
+      "location": "Latin America | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/full-stack-developer-at-remote-leverage-4501984323",
+      "published": "",
+      "snippet": "# Full Stack Developer ## Join or sign in to find your next job Responsibilities: • Design, build, and maintain internal web applications used across all departments. • Develop full-stack features end-to-end, including frontend, backend APIs, database, and deployment. • Design backend services and data flows that scale reliably, applying distributed-systems fundamentals. • Integrate internal tools with third-party platforms using APIs, webhooks, and MCPs. • Utilize AI heavily in day-to-day work and build AI-powered features on top of LLMs. [...] • Investigate and resolve production issues end-",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Full Stack Developer | Remote",
+      "company": "Crossing Hurdles",
+      "location": "Latin America | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/full-stack-developer-remote-at-crossing-hurdles-4500544898",
+      "published": "",
+      "snippet": "# Full Stack Developer / Remote #### Crossing Hurdles Latin America Be among the first 25 applicants See who Crossing Hurdles has hired for this role Crossing HurdlesLatin America See who Crossing Hurdles has hired for this role ## Crossing Hurdles provided pay range This range is provided by Crossing Hurdles. Your actual pay will be based on your skills and experience — talk with your recruiter to learn more. ### Base pay range $65.00/hr - $120.00/hr [...] - ### Seniority level Associate - ### Employment type Contract - ### Industries Software Development, Information Services, and IT Service",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Full Stack Developer",
+      "company": "Remote Leverage",
+      "location": "Latin America | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/full-stack-developer-at-remote-leverage-4493661284",
+      "published": "2026-11-23",
+      "snippet": "# Full Stack Developer Hiring REMOTE Full Stack Developer - Multiple positions immediately available. We help US businesses hire applicants from various countries for REMOTE job opportunities, and we have multiple open Full Stack Developer positions we need to fill immediately. You would be working directly with the business. Responsibilities: [...] Responsibilities: - Use Git with branches, pull requests, and code review as the standard workflow. - Document architecture decisions, APIs, data models, and internal processes for team scalability. - Collaborate asynchronously across time zones wi",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Remote Full Stack Developer",
+      "company": "Turing",
+      "location": "Remote",
+      "url": "https://www.linkedin.com/jobs/view/remote-full-stack-developer-at-turing-4501890466",
+      "published": "",
+      "snippet": "Apply for Remote Full Stack Developer at Turing in Washington DC-Baltimore Area. Contract Mid-Senior level role.",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Full Stack Developer",
+      "company": "Leidos",
+      "location": "Ashburn, VA | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/full-stack-developer-at-leidos-4501608020",
+      "published": "",
+      "snippet": "Mid-Level Full Stack Developer (Remote) $190,000 - $210,000 7 months ago",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Golang Full Stack Developer",
+      "company": "iTek People Inc",
+      "location": "Remote",
+      "url": "https://www.linkedin.com/jobs/view/golang-full-stack-developer-at-itek-people-inc-4501187756",
+      "published": "",
+      "snippet": "Full Stack Developer NJ/Hartford, CT -Remote 12 Months. Duties:Design, architect, and implement scalable full-stack, distributed, and data-",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Java Full Stack Developer 1016 Remote",
+      "company": "Remote Hunter",
+      "location": "Remote",
+      "url": "https://www.linkedin.com/jobs/view/java-full-stack-developer-1016-remote-at-remote-hunter-4502159439",
+      "published": "",
+      "snippet": "Requirements: 5+ years of experience in Java Full Stack Development. Strong knowledge of Core Java and Java 8 or above. Expertise in Spring",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Senior Full-Stack .NET Developer (OpenText Content Server)",
+      "company": "Chandra Technologies Inc",
+      "location": "Remote",
+      "url": "https://www.linkedin.com/jobs/view/senior-full-stack-net-developer-opentext-content-server-remote-at-chandra-technologies-inc-4500384752",
+      "published": "",
+      "snippet": "Apply for Senior Full-Stack .NET Developer (OpenText Content Server) - REMOTE at Chandra Technologies, Inc in Washington, DC.",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Senior Full Stack .NET Developer",
+      "company": "Team Velocity",
+      "location": "Remote",
+      "url": "https://www.linkedin.com/jobs/view/senior-full-stack-net-developer-at-team-velocity-4502195058",
+      "published": "",
+      "snippet": "This is a full-time, salaried, remote position. Candidate must reside within the Continental U.S. Eastern or Central time zones highly preferred",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Java Full Stack Developer - US Remote",
+      "company": "TalentHop",
+      "location": "Remote",
+      "url": "https://www.linkedin.com/jobs/view/java-full-stack-developer-us-remote-at-talenthop-4500362473",
+      "published": "",
+      "snippet": "The JAVA FULL STACK DEVELOPER role is designed for a skilled professional with 4 to 7 years of experience, specializing in the ColdFusion",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Full Stack Developer",
+      "company": "Jobsought",
+      "location": "Atlanta, GA | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/full-stack-developer-at-jobsought-4503228653",
+      "published": "",
+      "snippet": "Get notified about new Full Stack Engineer jobs in Atlanta, GA. ... Full Stack Developer - Remote. Lazer Logistics. Alpharetta, GA 1 week",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Net Full Stack Developer",
+      "company": "Veridian Tech Solutions, Inc.",
+      "location": "Remote",
+      "url": "https://www.linkedin.com/jobs/view/net-full-stack-developer-at-veridian-tech-solutions-inc-4501810788",
+      "published": "",
+      "snippet": "Job Title – .Net Full Stack Developer. Location – Grand Prairie, Texas USA 75050. Working model – Hybrid - (2 Weeks Remote & 2 Weeks work",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Fullstack Developer (Python,React)",
+      "company": "Brillio",
+      "location": "",
+      "url": "https://www.linkedin.com/jobs/view/fullstack-developer-python-react-at-brillio-4502196124",
+      "published": "",
+      "snippet": "We are seeking a highly skilled Full Stack Developer with strong expertise in Python, React AWS, and Serverless technologies (AWS Lambda) to",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Full Stack Developer",
+      "company": "TaskVerse",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/full-stack-developer-at-taskverse-4501902201",
+      "published": "",
+      "snippet": "Apply for Full Stack Developer at TaskVerse in United States. Full-time Associate role. See responsibilities, qualifications, and similar",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Java Full Stack Developer",
+      "company": "Coforge",
+      "location": "United States | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/java-full-stack-developer-at-coforge-4501285032",
+      "published": "",
+      "snippet": "Apply for Java Full Stack Developer at Coforge in United States. Full-time Mid-Senior level role. See responsibilities, qualifications",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Mid Level React/Redux Frontend Developer (Remote)",
+      "company": "GovCIO",
+      "location": "United States | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/mid-level-react-redux-frontend-developer-remote-at-govcio-4497835596",
+      "published": "2026-12-02",
+      "snippet": "# Mid Level React/Redux Frontend Developer (Remote) ## Join or sign in to save this job This hands-on individual contributor role focuses on creating reliable, accessible user experiences, resolving complex technical issues, and collaborating with cross-functional teammates within established technical direction. The developer will also contribute to approved AI-enabled enhancements where they improve user experience, delivery efficiency, or application support. This is a fully remote position open to candidates within the Continental United States (CONUS). Responsibilities [...] Frontend Deve",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Senior React Developer - Remote Work",
+      "company": "INDI Staffing Services",
+      "location": "Latin America | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/senior-react-developer-remote-work-at-indi-staffing-services-4494650560",
+      "published": "2026-11-26",
+      "snippet": "# Senior React Developer - Remote Work ## People also viewed ## Similar jobs - Senior Frontend Engineer ### Senior Frontend Engineer - Senior Frontend Developer (Angular.js/React.js) ### Senior Frontend Developer (Angular.js/React.js) - Senior Frontend Developer (Angular.js/React.js) ### Senior Frontend Developer (Angular.js/React.js) - Senior React & TypeScript Engineer - Remote Work | REF#302219 ### Senior React & TypeScript Engineer - Remote Work | REF#302219 - Senior Frontend Developer (React.js+Next.js) [...] ### Senior Frontend Developer (React.js+Next.js) - Senior Frontend Developer (An",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "React + TypeScript Developer - Remote Work",
+      "company": "BairesDev",
+      "location": "Latin America | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/react-%2B-typescript-developer-remote-work-at-bairesdev-4494051038",
+      "published": "2026-11-23",
+      "snippet": "# React + TypeScript Developer - Remote Work #### BairesDev Latin America Be among the first 25 applicants See who BairesDev has hired for this role BairesDevLatin America See who BairesDev has hired for this role - ### Seniority level Mid-Senior level - ### Employment type Full-time - ### Industries [...] ## People also viewed ## Similar jobs - Front End Developer - Marketing ### Front End Developer - Marketing - Full Stack Developer ### Full Stack Developer - Senior React Developer - Remote Work ### Senior React Developer - Remote Work - Senior Full-Stack Developer (React/TypeScript) ### Sen",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "React Developer",
+      "company": "Netrolynx AI",
+      "location": "United States | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/react-developer-at-netrolynx-ai-4495725217",
+      "published": "2026-12-04",
+      "snippet": "# React Developer ## Sign in to tailor your resume Bright Vision Technologies offers opportunities for professional growth while working with colleagues across technology and business disciplines. About The Role Bright Vision Technologies is seeking a Senior React Developer to build, test, and support enterprise software applications and services. This is a full-time, remote, direct W-2 position with an annual salary range of $115,000 to $165,000. [...] Benefits This position offers a remote work arrangement, full-time direct W-2 employment, and an annual salary range of $115,000 to $165,000.",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Remote React React-Native Java Developer Contract",
+      "company": "Candor PS",
+      "location": "San Jose, CA | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/remote-react-react-native-java-developer-contract-at-candor-ps-4489126662",
+      "published": "2026-11-25",
+      "snippet": "# Remote React React-Native Java Developer Contract ## Candor PS provided pay range ### Base pay range Interview Process Please be prepared for a rigorous technical evaluation. This role requires strong hands-on coding capabilities in Java, React, and React Native. 1. There will be a 30+ minute live coding screen on a video call (with screen share) led by a Senior Developer. 2. Please apply only if you are comfortable with live coding interviews. The sessions will test your applied knowledge, architectural design, and programming expertise across both backend and frontend domains. [...] Key Re",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "React Developer",
+      "company": "Bright Vision Technologies",
+      "location": "Frisco, TX | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/react-developer-at-bright-vision-technologies-4492955448",
+      "published": "2026-11-21",
+      "snippet": "# React Developer Bright Vision TechnologiesFrisco, TX #### Bright Vision Technologies Frisco, TX 2 weeks ago Over 200 applicants See who Bright Vision Technologies has hired for this role Bright Vision TechnologiesFrisco, TX See who Bright Vision Technologies has hired for this role React Developer – Remote [...] Bright Vision Technologiesis a technology consulting and software development company delivering cloud, AI, data, and enterprise solutions across the United States. This is a fantastic opportunity to join an established and well-respected organization offering tremendous career growt",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Frontend Developer (React) - Remote Work | REF#290578",
+      "company": "BairesDev",
+      "location": "Latin America | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/frontend-developer-react-remote-work-ref%23290578-at-bairesdev-4500095166",
+      "published": "2026-12-09",
+      "snippet": "# Frontend Developer (React) - Remote Work / REF#290578 #### BairesDev Latin America Be among the first 25 applicants See who BairesDev has hired for this role BairesDevLatin America See who BairesDev has hired for this role - ### Seniority level Mid-Senior level - ### Employment type Full-time - ### Industries IT Services and IT Consulting Referrals increase your chances of interviewing at BairesDev by 2x See who you know Get notified when a new job is posted. [...] # People also viewed ## Similar jobs - [Desenvolvedor React Frontend Sênior \\[100% remoto\\]]() ### Desenvolvedor React Frontend",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Frontend Developer (React) - Remote Work",
+      "company": "BairesDev",
+      "location": "Latin America | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/frontend-developer-react-remote-work-at-bairesdev-4494041175",
+      "published": "2026-11-23",
+      "snippet": "# Frontend Developer (React) - Remote Work #### BairesDev Latin America Be among the first 25 applicants See who BairesDev has hired for this role BairesDevLatin America See who BairesDev has hired for this role - ### Seniority level Mid-Senior level - ### Employment type Full-time - ### Industries [...] IT Services and IT Consulting Referrals increase your chances of interviewing at BairesDev by 2x See who you know Get notified about new Frontend Developer jobs in Latin America. Sign in to create job alert [...] ## People also viewed ## Similar jobs - Frontend Engineer (React/Next.js) - Remot",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Front-End Developer (Angular 20/100% remote in Spain)",
+      "company": "UST España & Latam",
+      "location": "Spain | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/4490685656",
+      "published": "2026-11-25",
+      "snippet": "# People also viewed ## Similar jobs - Full Stack Developer ### Full Stack Developer - Staff Software Engineer, Frontend ### Staff Software Engineer, Frontend - Frontend Engineer (m/f/d) ### Frontend Engineer (m/f/d) - FrontEnd Developer ### FrontEnd Developer - Desarrollador de front-end ### Desarrollador de front-end - React Developer (90% remoto Madrid) ### React Developer (90% remoto Madrid) - Software Development Engineer- Frontend",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "React Developer",
+      "company": "Aroha Technologies, Inc",
+      "location": "Charlotte, NC | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/react-developer-at-aroha-technologies-inc-4496925474",
+      "published": "2026-12-02",
+      "snippet": "# React Developer ## People also viewed ## Similar jobs - SR. SOFTWARE DEVELOPER FULL STACK - REMOTE ### SR. SOFTWARE DEVELOPER FULL STACK - REMOTE - Senior Full Stack Developer ### Senior Full Stack Developer - REMOTE - Engineer II (Middleware) ### REMOTE - Engineer II (Middleware) - Software Engineer I, Fullstack (Disputes Platform) ### Software Engineer I, Fullstack (Disputes Platform) - Cyber Full-Stack Software Engineer ### Cyber Full-Stack Software Engineer - Ground Control Software Engineer",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "TypeScript Developer - Remote Work",
+      "company": "BairesDev",
+      "location": "Latin America | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/typescript-developer-remote-work-at-bairesdev-4494000020",
+      "published": "2026-11-23",
+      "snippet": "# TypeScript Developer - Remote Work ## People also viewed ### Full Stack Software Development Engineer - Mexico - Desenvolvedor(a) Fullstack ### Desenvolvedor(a) Fullstack - Full Stack Developer ### Full Stack Developer - Software Engineer II - React Native - Krak ### Software Engineer II - React Native - Krak - React + TypeScript Developer - Remote Work ### React + TypeScript Developer - Remote Work - React + TypeScript Developer - Remote Work [...] ## Explore top content on LinkedIn ### React + TypeScript Developer - Remote Work Find curated posts and insights for relevant topics all in one",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Fullstack React Developer",
+      "company": "Netrolynx AI",
+      "location": "United States | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/fullstack-react-developer-at-netrolynx-ai-4492635773",
+      "published": "2026-11-27",
+      "snippet": "# Fullstack React Developer Qualifications - Sound judgment, attention to detail, and a responsible approach to owning tasks through completion. - Collaborative communication skills and an interest in sharing knowledge and supporting the development of peers. - Ability to organize work effectively and contribute consistently within a part-time schedule and a remote-native team. Responsibilities [...] Benefits KKR offers a listed salary range of $67,000 to $99,000 for this mid-level, part-time position. Team members can expect flexible hours, wellness perks, and meaningful career development su",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "React Native Developer (Remote)",
+      "company": "Techouts",
+      "location": "Orlando, FL | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/react-native-developer-remote-at-techouts-4492453511",
+      "published": "2026-11-19",
+      "snippet": "# React Native Developer (Remote) #### Techouts Orlando, FL Over 200 applicants See who Techouts has hired for this role TechoutsOrlando, FL See who Techouts has hired for this role - ### Seniority level Mid-Senior level - ### Employment type Contract - ### Industries Information Technology & Services Referrals increase your chances of interviewing at Techouts by 2x See who you know Get notified when a new job is posted. [...] ## People also viewed ## Similar jobs - React Native Mobile Developer ### React Native Mobile Developer - Staff Software Engineer, Frontend ### Staff Software Engineer,",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Full Stack Developer- React",
+      "company": "AgileGrid Solutions",
+      "location": "United States | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/full-stack-developer-react-at-agilegrid-solutions-4501337856",
+      "published": "2026-12-11",
+      "snippet": "# Full Stack Developer- React ## Sign in to tailor your resume The role combines expert-level fullstack development with close collaboration in an agile product team. You will work with Java or Kotlin on the backend and React with TypeScript on the frontend, applying sound engineering practices throughout delivery. The technology environment includes Spring Boot, GCP, GitLab CI/CD, and Docker. Collaboration is available in a hybrid model in Wrocław or fully remotely. The B2B rate is PLN 140–180 per hour, net, plus VAT. Qualifications [...] The engagement is offered on a B2B basis, with a rate",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Staff Full stack Engineer (Contract) | Rust and Java (Primary) | React and Python (Secondary) | Fully Remote (EU-based) | £500-600/day | Out",
+      "company": "Owen Thomas | B Corp™",
+      "location": "European Union | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/staff-full-stack-engineer-contract-rust-and-java-primary-react-and-python-secondary-fully-remote-eu-based-%C2%A3500-600-day-outside-ir35-12-month-contract-at-owen-thomas-b-corp%E2%84%A2-4501374872",
+      "published": "2026-12-11",
+      "snippet": "### Staff Full stack Engineer (Contract) | Rust and Java (Primary) | React and Python (Secondary) | Fully Remote (EU-based) | £500-600/day | Outside IR35 | 12-month contract #### Owen Thomas | B Corp™ European Union See who Owen Thomas | B Corp™ has hired for this role Owen Thomas | B Corp™European Union See who Owen Thomas | B Corp™ has hired for this role - ### Seniority level Mid-Senior level - ### Employment type Contract - ### Industries [...] # People also viewed ## Similar jobs - Full Stack Developer ### Full Stack Developer - Freelance Software Engineer ### Freelance Software Engineer",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Python Developer",
+      "company": "Torentify",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/python-developer-at-torentify-4503241474",
+      "published": "2026-12-16",
+      "snippet": "This remote Senior Python Developer role focuses on backend and API development for NextEra Energy's engineering applications. $145,000 - $200,000 6 days",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Python Developer | Remote",
+      "company": "Crossing Hurdles",
+      "location": "Remote",
+      "url": "https://www.linkedin.com/jobs/view/python-developer-remote-at-crossing-hurdles-4502126161",
+      "published": "2026-12-16",
+      "snippet": "Base pay range $60.00/hr - $120.00/hr Position: Compensation: $60 - $120/hour Location: Global, fully remote Commitment: 10 40 hours/week Role … $55 - $65 4",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Python Developer | Remote",
+      "company": "Crossing Hurdles",
+      "location": "APJ | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/python-developer-remote-at-crossing-hurdles-4490432335",
+      "published": "2026-11-17",
+      "snippet": "# Python Developer / Remote #### Crossing Hurdles APJ Be among the first 25 applicants See who Crossing Hurdles has hired for this role Crossing HurdlesAPJ See who Crossing Hurdles has hired for this role ## Crossing Hurdles provided pay range This range is provided by Crossing Hurdles. Your actual pay will be based on your skills and experience — talk with your recruiter to learn more. ### Base pay range $60.00/hr - $120.00/hr - ### Seniority level [...] Associate - ### Employment type Contract - ### Industries IT Services and IT Consulting and Research Services Referrals increase your chance",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Python Developer",
+      "company": "Matricstek Inc.",
+      "location": "Oklahoma City, OK | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/python-developer-at-matricstek-inc-4499697628",
+      "published": "2026-12-10",
+      "snippet": "# Python Developer #### Matricstek Inc. Oklahoma City, OK See who Matricstek Inc. has hired for this role Matricstek Inc.Oklahoma City, OK See who Matricstek Inc. has hired for this role - ### Seniority level Internship - ### Employment type Full-time - ### Industries IT System Training and Support Referrals increase your chances of interviewing at Matricstek Inc. by 2x See who you know [...] ## Featured Benefits ### Inferred from the description for this job - Medical insurance - Vision insurance - Dental insurance ## Similar jobs ## People also viewed - Software Engineer - Global (Remote) ##",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Python Developer",
+      "company": "AgileGrid Solutions",
+      "location": "",
+      "url": "https://www.linkedin.com/jobs/view/python-developer-at-agilegrid-solutions-4502651571",
+      "published": "2026-12-15",
+      "snippet": "VITS US is seeking a Python Developer to contribute to AI and machine learning application development in a hybrid work environment based in Washington, DC.",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "UI/UX Designer - Remote",
+      "company": "LS Solutions",
+      "location": "Milwaukee, WI | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/ui-ux-designer-remote-at-ls-solutions-4501547999",
+      "published": "2026-12-12",
+      "snippet": "# UI/UX Designer - Remote We’re looking for experienced visual designers and digital artists who can demonstrate real, end-to-end work directly in the tools they use day to day. Your submission should show how you approach a practical creative task, while also providing the finished outputs and the original working files so others can see your process clearly. Key Responsibilities [...] - Retouch, composite, and prepare finished images in Photoshop, or curate and grade photo sets in Lightroom. - Create social and marketing graphics using Canva. - Design app or web screens in Figma, building wi",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "UI/UX Designer",
+      "company": "AgileGrid Solutions",
+      "location": "United States | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/ui-ux-designer-at-agilegrid-solutions-4502218110",
+      "published": "",
+      "snippet": "UI/UX Designer at AgileGrid. This is remote contract work. At least two years of professional experience … $80,000 - $120,000 4 days ago -",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "UI/UX Designer",
+      "company": "Netrolynx AI",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/ui-ux-designer-at-netrolynx-ai-4500761915",
+      "published": "",
+      "snippet": "This fully remote contract opportunity offers scheduling flexibility, allowing you to complete sessions around your existing commitments. You",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "UI/UX Designer",
+      "company": "TaskVerse",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/ui-ux-designer-at-taskverse-4502293728",
+      "published": "",
+      "snippet": "Workada is seeking experienced graphic designers, photo editors, UI/UX designers, and 3D texture artists for paid, remote contract assignments.",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Senior UI/UX Designer (Product Design)",
+      "company": "Jobgether",
+      "location": "Remote",
+      "url": "https://www.linkedin.com/jobs/view/senior-ui-ux-designer-product-design-at-jobgether-4502137380",
+      "published": "",
+      "snippet": "Fully remote working flexibility within the Eastern Time Zone. Access to a downtown Cleveland headquarters for employees located nearby.",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "UX Designer",
+      "company": "UST",
+      "location": "Washington, United States | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/ux-designer-at-ust-4500797066",
+      "published": "",
+      "snippet": "User Interface/User Experience Designer (UI/UX Designer) (Remote) ... User Interface Designer jobs. 13,154 open jobs · Engineer jobs. 555,845",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "marketing, UI, and UX design.",
+      "company": "KadePay",
+      "location": "Remote",
+      "url": "https://www.linkedin.com/jobs/view/marketing-ui-and-ux-design-at-kadepay-4501235348",
+      "published": "",
+      "snippet": "User Interface/User Experience Designer (UI/UX Designer) (Remote). User Interface/User Experience Designer (UI/UX Designer) (Remote).",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "UI/UX Designer ($150–175/hr)",
+      "company": "Begun",
+      "location": "Washington, DC | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/ui-ux-designer-%24150%E2%80%93175-hr-at-begun-4501068568",
+      "published": "",
+      "snippet": "# UI/UX Designer ($150–175/hr) #### Begun Washington, DC Be among the first 25 applicants See who Begun has hired for this role BegunWashington, DC See who Begun has hired for this role - ### Seniority level Mid-Senior level - ### Employment type Contract - ### Industries Technology, Information and Internet Referrals increase your chances of interviewing at Begun by 2x See who you know Get notified when a new job is posted. [...] ## People also viewed ## Similar jobs - UX Designer ### UX Designer - Digital Product Design Lead ### Digital Product Design Lead - Senior Designer (Remote) ### Seni",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "UI / UX & Motion Designer – Digital Adoption",
+      "company": "Tranzeal Incorporated",
+      "location": "",
+      "url": "https://www.linkedin.com/jobs/view/ui-ux-motion-designer-%E2%80%93-digital-adoption-at-tranzeal-incorporated-4501866113",
+      "published": "",
+      "snippet": "We are looking for a UI/UX, visual, or motion designer to support our Digital Adoption team. The role combines UI design, motion graphics, and",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Front End Developer (React.js, HTML)",
+      "company": "Superworq",
+      "location": "Remote",
+      "url": "https://www.linkedin.com/jobs/view/front-end-developer-react-js-html-at-superworq-4501805453",
+      "published": "",
+      "snippet": "NetCentrics is seeking a skilled Front-End Developer to support our customer in a 100% remote, full-time capacity, available under either W-2 or 1099 employment",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Front End Developer (React.js, Next.js)",
+      "company": "Superworq",
+      "location": "United States | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/front-end-developer-react-js-next-js-at-superworq-4499348030",
+      "published": "2026-12-09",
+      "snippet": "# Front End Developer (React.js, Next.js) ## Sign in to tailor your resume This role involves ownership of the user interface, component architecture, and content operations for a content-rich site comprising more than 80 routes, including document and video libraries. The developer will work across the CI/CD pipeline, ensuring the delivery of accessible, responsive, and standards-compliant pages that adhere to the U.S. Web Design System (USWDS) requirements. [...] Qualifications - Relevant certifications such as Microsoft Azure Developer, GitHub Actions, or accessibility credentials (e.g., Se",
       "apply_email": "",
       "source": "LinkedIn job"
     },
@@ -138,16 +728,6 @@
       "url": "https://www.linkedin.com/jobs/view/junior-midlevel-node-developer-remote-at-indi-staffing-services-4494633895",
       "published": "2026-11-25",
       "snippet": "# Junior/MidLevel Node Developer - Remote ## People also viewed ## Similar jobs - Backend Engineer (Node) - Remote Work ### Backend Engineer (Node) - Remote Work - Backend Engineer (Node) - Remote Work ### Backend Engineer (Node) - Remote Work - Node.js Software Engineer - Remote Work ### Node.js Software Engineer - Remote Work - Backend Engineer (Node.js + JavaScript) - Remote Work | REF#298044 ### Backend Engineer (Node.js + JavaScript) - Remote Work | REF#298044 - Ingeniero de Software Node.js Junior - Trabajo Remoto [...] ### Ingeniero de Software Node.js Junior - Trabajo Remoto - Blockcha",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Backend Developer | Remote",
-      "company": "Crossing Hurdles",
-      "location": "United States | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/backend-developer-remote-at-crossing-hurdles-4491817670",
-      "published": "2026-11-18",
-      "snippet": "# Backend Developer / Remote #### Crossing Hurdles United States Be among the first 25 applicants See who Crossing Hurdles has hired for this role Crossing HurdlesUnited States See who Crossing Hurdles has hired for this role ## Crossing Hurdles provided pay range This range is provided by Crossing Hurdles. Your actual pay will be based on your skills and experience — talk with your recruiter to learn more. ### Base pay range $60.00/hr - $110.00/hr [...] - ### Seniority level Associate - ### Employment type Contract - ### Industries Software Development and IT Services and IT Consulting Referr",
       "apply_email": "",
       "source": "LinkedIn job"
     },
@@ -285,29 +865,9 @@
       "title": "Full Stack Developer",
       "company": "Remote Leverage",
       "location": "Latin America | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/full-stack-developer-at-remote-leverage-4493661284",
-      "published": "",
-      "snippet": "Title: Full Stack Developer at Remote Leverage — Latin America | LinkedIn Jobs",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Full Stack Developer",
-      "company": "Remote Leverage",
-      "location": "Latin America | LinkedIn Jobs",
       "url": "https://www.linkedin.com/jobs/view/full-stack-developer-at-remote-leverage-4489148999",
       "published": "",
       "snippet": "Title: Full Stack Developer at Remote Leverage — Latin America | LinkedIn Jobs",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Full Stack Developer, Mid-level",
-      "company": "Superworq",
-      "location": "United States | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/full-stack-developer-mid-level-at-superworq-4500130603",
-      "published": "2026-12-11",
-      "snippet": "# Full Stack Developer, Mid-level ## Join or sign in to find your next job This is a remote position offering the opportunity to contribute to a critical mission while working alongside a skilled and collaborative agile team. The ideal candidate will design, develop, enhance, debug, and implement software solutions, troubleshoot production issues, and participate in product integration and conversion efforts. The role requires strong technical skills, experience in agile development environments, and the ability to mentor junior developers. [...] - Experience with cloud platforms such as Amazo",
       "apply_email": "",
       "source": "LinkedIn job"
     },
@@ -462,46 +1022,6 @@
       "source": "LinkedIn job"
     },
     {
-      "title": "Full Stack Developer- React",
-      "company": "AgileGrid Solutions",
-      "location": "United States | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/full-stack-developer-react-at-agilegrid-solutions-4501337856",
-      "published": "2026-12-11",
-      "snippet": "# Full Stack Developer- React ## Sign in to tailor your resume The role combines expert-level fullstack development with close collaboration in an agile product team. You will work with Java or Kotlin on the backend and React with TypeScript on the frontend, applying sound engineering practices throughout delivery. The technology environment includes Spring Boot, GCP, GitLab CI/CD, and Docker. Collaboration is available in a hybrid model in Wrocław or fully remotely. The B2B rate is PLN 140–180 per hour, net, plus VAT. Qualifications [...] The engagement is offered on a B2B basis, with a rate",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "React + TypeScript Developer - Remote Work",
-      "company": "BairesDev",
-      "location": "Latin America | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/react-%2B-typescript-developer-remote-work-at-bairesdev-4494051038",
-      "published": "",
-      "snippet": "Title: React + TypeScript Developer - Remote Work at BairesDev — Latin America | LinkedIn Jobs",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Frontend Developer (React) - Remote Work | REF#290578",
-      "company": "BairesDev",
-      "location": "Latin America | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/frontend-developer-react-remote-work-ref%23290578-at-bairesdev-4500095166",
-      "published": "",
-      "snippet": "Title: Frontend Developer (React) - Remote Work | REF#290578 at BairesDev — Latin America | LinkedIn Jobs",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Senior React Developer - Remote Work",
-      "company": "INDI Staffing Services",
-      "location": "Latin America | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/senior-react-developer-remote-work-at-indi-staffing-services-4494650560",
-      "published": "",
-      "snippet": "Title: Senior React Developer - Remote Work at INDI Staffing Services — Latin America | LinkedIn Jobs",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
       "title": "React + TypeScript Developer - Remote Work",
       "company": "BairesDev",
       "location": "Latin America | LinkedIn Jobs",
@@ -518,16 +1038,6 @@
       "url": "https://www.linkedin.com/jobs/view/senior-react-developer-remote-at-indi-staffing-services-4492073045",
       "published": "",
       "snippet": "Title: Senior React Developer - Remote at INDI Staffing Services — Latin America | LinkedIn Jobs",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "React Developer",
-      "company": "Netrolynx AI",
-      "location": "United States | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/react-developer-at-netrolynx-ai-4495725217",
-      "published": "2026-12-04",
-      "snippet": "# React Developer ## Sign in to tailor your resume Bright Vision Technologies offers opportunities for professional growth while working with colleagues across technology and business disciplines. About The Role Bright Vision Technologies is seeking a Senior React Developer to build, test, and support enterprise software applications and services. This is a full-time, remote, direct W-2 position with an annual salary range of $115,000 to $165,000. [...] Benefits This position offers a remote work arrangement, full-time direct W-2 employment, and an annual salary range of $115,000 to $165,000.",
       "apply_email": "",
       "source": "LinkedIn job"
     },
@@ -568,36 +1078,6 @@
       "url": "https://www.linkedin.com/jobs/view/react-software-developer-remote-at-indi-staffing-services-4492053666",
       "published": "",
       "snippet": "Title: React Software Developer - Remote at INDI Staffing Services — Latin America | LinkedIn Jobs",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "React Developer",
-      "company": "Bright Vision Technologies",
-      "location": "Frisco, TX | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/react-developer-at-bright-vision-technologies-4492955448",
-      "published": "2026-11-21",
-      "snippet": "# React Developer Bright Vision TechnologiesFrisco, TX #### Bright Vision Technologies Frisco, TX 2 weeks ago Over 200 applicants See who Bright Vision Technologies has hired for this role Bright Vision TechnologiesFrisco, TX See who Bright Vision Technologies has hired for this role React Developer – Remote [...] Bright Vision Technologiesis a technology consulting and software development company delivering cloud, AI, data, and enterprise solutions across the United States. This is a fantastic opportunity to join an established and well-respected organization offering tremendous career growt",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Frontend Developer (React) - Remote Work",
-      "company": "BairesDev",
-      "location": "Latin America | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/frontend-developer-react-remote-work-at-bairesdev-4494041175",
-      "published": "",
-      "snippet": "Title: Frontend Developer (React) - Remote Work at BairesDev — Latin America | LinkedIn Jobs",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "React Native Developer (Remote)",
-      "company": "Techouts",
-      "location": "Orlando, FL | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/react-native-developer-remote-at-techouts-4492453511",
-      "published": "2026-11-19",
-      "snippet": "# React Native Developer (Remote) #### Techouts Orlando, FL Over 200 applicants See who Techouts has hired for this role TechoutsOrlando, FL See who Techouts has hired for this role - ### Seniority level Mid-Senior level - ### Employment type Contract - ### Industries Information Technology & Services Referrals increase your chances of interviewing at Techouts by 2x See who you know Get notified when a new job is posted. [...] ## People also viewed ## Similar jobs - React Native Mobile Developer ### React Native Mobile Developer - Staff Software Engineer, Frontend ### Staff Software Engineer,",
       "apply_email": "",
       "source": "LinkedIn job"
     },
@@ -648,16 +1128,6 @@
       "url": "https://www.linkedin.com/jobs/view/python-developer-remote-at-ls-solutions-4501554625",
       "published": "2026-12-12",
       "snippet": "# Python Developer - Remote #### LS Solutions Mesa, AZ Be among the first 25 applicants See who LS Solutions has hired for this role LS SolutionsMesa, AZ See who LS Solutions has hired for this role - ### Seniority level Entry level - ### Employment type Full-time - ### Industries Human Resources Services Referrals increase your chances of interviewing at LS Solutions by 2x See who you know Get notified when a new job is posted. [...] ## People also viewed ## Similar jobs - Palantir Developer ### Palantir Developer - Staff Software Engineer, DevEx ### Staff Software Engineer, DevEx - Systems D",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Python Developer | Remote",
-      "company": "Crossing Hurdles",
-      "location": "APJ | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/python-developer-remote-at-crossing-hurdles-4490432335",
-      "published": "2026-11-17",
-      "snippet": "# Python Developer / Remote #### Crossing Hurdles APJ Be among the first 25 applicants See who Crossing Hurdles has hired for this role Crossing HurdlesAPJ See who Crossing Hurdles has hired for this role ## Crossing Hurdles provided pay range This range is provided by Crossing Hurdles. Your actual pay will be based on your skills and experience — talk with your recruiter to learn more. ### Base pay range $60.00/hr - $120.00/hr - ### Seniority level [...] Associate - ### Employment type Contract - ### Industries IT Services and IT Consulting and Research Services Referrals increase your chance",
       "apply_email": "",
       "source": "LinkedIn job"
     },
@@ -902,36 +1372,6 @@
       "source": "LinkedIn job"
     },
     {
-      "title": "Frontend Developer - Remote",
-      "company": "YO AI Labs",
-      "location": "New York, NY | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/frontend-developer-remote-at-yo-ai-labs-4495004836",
-      "published": "2026-12-09",
-      "snippet": "# Frontend Developer - Remote ## YO AI Labs provided pay range ### Base pay range Role Summary We are seeking experienced Frontend/UI Engineers to create challenging coding tasks based on screenshots, UI mockups, diagrams, and screen recordings, with clear implementation requirements and measurable success criteria. Key Responsibilities Frontend Development, React.js, TypeScript, UI Engineering, GitHub, JavaScript, UI/UX, SVG, Canvas, Coding Evaluation, Technical Documentation. Role Type:ContractorLocation:RemoteEngagement:Project-Based Role Summary [...] - Public GitHub profile with substanti",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Mid Level React/Redux Frontend Developer (Remote)",
-      "company": "GovCIO",
-      "location": "United States | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/mid-level-react-redux-frontend-developer-remote-at-govcio-4497835596",
-      "published": "2026-12-02",
-      "snippet": "# Mid Level React/Redux Frontend Developer (Remote) ## Join or sign in to save this job This hands-on individual contributor role focuses on creating reliable, accessible user experiences, resolving complex technical issues, and collaborating with cross-functional teammates within established technical direction. The developer will also contribute to approved AI-enabled enhancements where they improve user experience, delivery efficiency, or application support. This is a fully remote position open to candidates within the Continental United States (CONUS). Responsibilities [...] Frontend Deve",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Front-End Developer (Angular 20/100% remote in Spain)",
-      "company": "UST España & Latam",
-      "location": "Spain | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/4490685656",
-      "published": "2026-11-25",
-      "snippet": "# UST España & Latam provided pay range ## Base pay range ✅ Please note: This role specifically requires hands-on experience working with Angular 20 or newer versions. Candidates whose experience is mainly focused on Angular 16, 17, 18 or previous versions may not match the current project requirements. If you enjoy building modern Front-End applications and want to continue developing your skills within an international team, we'd love to hear from you. What will you do? 🔹 Develop and maintain modern applications using Angular 20+ and TypeScript. [...] 🔹 Create reusable, scalable and maintain",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
       "title": "Front-End Engineer (React Three Fiber · AI-Assisted Development",
       "company": "HCLTech",
       "location": "Hoboken, NJ | LinkedIn Jobs",
@@ -1042,42 +1482,12 @@
       "source": "LinkedIn job"
     },
     {
-      "title": "Full Stack Developer | Remote",
-      "company": "Crossing Hurdles",
-      "location": "Latin America | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/full-stack-developer-remote-at-crossing-hurdles-4500544898",
-      "published": "",
-      "snippet": "# Full Stack Developer / Remote #### Crossing Hurdles Latin America Be among the first 25 applicants See who Crossing Hurdles has hired for this role Crossing HurdlesLatin America See who Crossing Hurdles has hired for this role ## Crossing Hurdles provided pay range This range is provided by Crossing Hurdles. Your actual pay will be based on your skills and experience — talk with your recruiter to learn more. ### Base pay range $65.00/hr - $120.00/hr [...] - ### Seniority level Associate - ### Employment type Contract - ### Industries Software Development, Information Services, and IT Service",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
       "title": "Remote Full Stack Developer",
       "company": "Turing",
       "location": "Dallas-Fort Worth Metroplex",
       "url": "https://www.linkedin.com/jobs/view/remote-full-stack-developer-at-turing-4501413559",
       "published": "",
       "snippet": "Apply for Remote Full Stack Developer at Turing in Dallas-Fort Worth Metroplex. Contract Mid-Senior level role.",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Java Full Stack Developer",
-      "company": "Coforge",
-      "location": "United States | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/java-full-stack-developer-at-coforge-4501285032",
-      "published": "",
-      "snippet": "Apply for Java Full Stack Developer at Coforge in United States. Full-time Mid-Senior level role. Remote Java Full Stack Developer … $140,000",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Senior Full-Stack .NET Developer (OpenText Content Server)",
-      "company": "Chandra Technologies Inc",
-      "location": "Remote",
-      "url": "https://www.linkedin.com/jobs/view/senior-full-stack-net-developer-opentext-content-server-remote-at-chandra-technologies-inc-4500384752",
-      "published": "",
-      "snippet": "Apply for Senior Full-Stack .NET Developer (OpenText Content Server) - REMOTE at Chandra Technologies, Inc in Washington, DC.",
       "apply_email": "",
       "source": "LinkedIn job"
     },
@@ -1102,32 +1512,12 @@
       "source": "LinkedIn job"
     },
     {
-      "title": "Java Full Stack Developer - US Remote",
-      "company": "TalentHop",
-      "location": "Remote",
-      "url": "https://www.linkedin.com/jobs/view/java-full-stack-developer-us-remote-at-talenthop-4500362473",
-      "published": "",
-      "snippet": "The JAVA FULL STACK DEVELOPER role is designed for a skilled professional with 4 to 7 years of experience, specializing in the ColdFusion",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
       "title": "Full Stack Developer",
       "company": "EVERYWHERE Communications",
       "location": "Remote",
       "url": "https://www.linkedin.com/jobs/view/full-stack-developer-at-everywhere-communications-4501768946",
       "published": "",
       "snippet": "Apply for Full Stack Developer at EVERYWHERE Communications in Annapolis, MD. $140,000.00/yr - $150,000.00/yr. Remote position with periodic",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Full Stack Developer",
-      "company": "TaskVerse",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/full-stack-developer-at-taskverse-4501902201",
-      "published": "",
-      "snippet": "Apply for Full Stack Developer at TaskVerse in United States. Full-time Associate role. Full Stack Developer - Remote Full Stack Developer -",
       "apply_email": "",
       "source": "LinkedIn job"
     },
@@ -1342,36 +1732,6 @@
       "source": "LinkedIn job"
     },
     {
-      "title": "Backend Developer",
-      "company": "TaskVerse",
-      "location": "United States | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/backend-developer-at-taskverse-4501531465",
-      "published": "",
-      "snippet": "# Backend Developer ## Sign in to tailor your resume About The Company Workada connects skilled professionals with flexible, remote contract opportunities that draw on the work they already know how to do. We collaborate with contributors to create practical learning materials that help AI systems better understand how people use professional software in real-world settings. This role focuses on authentic software development workflows, including coding, testing, debugging, and collaborating through GitHub or GitLab. [...] This is remote contract work that can be scheduled around your availabi",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Backend Developer C#",
-      "company": "Netrolynx AI",
-      "location": "Remote",
-      "url": "https://www.linkedin.com/jobs/view/backend-developer-c%23-at-netrolynx-ai-4499574378",
-      "published": "",
-      "snippet": "Remotebridge is seeking a Backend C#/.NET Developer for a remote contract position. In this role, you will design, build, and maintain backend",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Backend Developer",
-      "company": "AgileGrid Solutions",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/backend-developer-at-agilegrid-solutions-4501723808",
-      "published": "",
-      "snippet": "Warner Bros. Discovery is seeking a skilled Back-end Developer for a remote, one-year contract assignment, with the possibility of extension or",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
       "title": "Back End Developer",
       "company": "Algorian Software Solutions",
       "location": "Remote",
@@ -1392,32 +1752,12 @@
       "source": "LinkedIn job"
     },
     {
-      "title": "Junior Back-End Engineer - Management Solutions (Dominican Republic)",
-      "company": "Truelogic",
-      "location": "United States | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/junior-back-end-engineer-management-solutions-dominican-republic-at-truelogic-4499568707",
-      "published": "2026-12-13",
-      "snippet": "# Junior Back-End Engineer - Management Solutions (Dominican Republic) ## Sign in to tailor your resume - 100% Remote Work: Enjoy the freedom to work from the location that helps you thrive. All it takes is a laptop and a reliable internet connection. - Highly Competitive USD Pay: Earn an excellent, market-leading compensation in USD, that goes beyond typical market offerings. [...] ## Similar jobs ### Application Developer (Associate/Mid/Senior) Penn Medicine, University of Pennsylvania Health System Philadelphia, PA - Backend Software Engineer - bnsf tech Trainee 2027 (Remote - US) - Softwar",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
       "title": "Net Developer - Backend",
       "company": "INSPYR Global Solutions",
       "location": "Arlington, TX",
       "url": "https://www.linkedin.com/jobs/view/net-developer-backend-at-inspyr-global-solutions-4499788384",
       "published": "",
       "snippet": "Title: .Net Developer - Backend Location: Remote LATAM Duration: 6+ month contract. Compensation: Competitive, based on experience",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Back End Developer",
-      "company": "Remote Hunter",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/back-end-developer-at-remote-hunter-4500959879",
-      "published": "",
-      "snippet": "The role involves designing, coding, testing, and maintaining software components",
       "apply_email": "",
       "source": "LinkedIn job"
     },
@@ -1972,16 +2312,6 @@
       "source": "LinkedIn job"
     },
     {
-      "title": "UI/UX Designer - Remote",
-      "company": "LS Solutions",
-      "location": "Milwaukee, WI",
-      "url": "https://www.linkedin.com/jobs/view/ui-ux-designer-remote-at-ls-solutions-4501547999",
-      "published": "2026-12-12",
-      "snippet": "Full-time Entry level role. We're looking for experienced visual designers and digital artists who can demonstrate real, end-to-end work directly in the tools",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
       "title": "UI/UX Designer",
       "company": "Netrolynx AI",
       "location": "United States",
@@ -2048,16 +2378,6 @@
       "url": "https://www.linkedin.com/jobs/view/backend-developer-at-hijob-work-4499561014",
       "published": "",
       "snippet": "This role is ideal for developers who enjoy building secure, scalable backend systems and working on real production applications, not demos.",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Backend Developer",
-      "company": "AgileGrid Solutions",
-      "location": "United States | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/backend-developer-at-agilegrid-solutions-4500808554",
-      "published": "",
-      "snippet": "# Backend Developer #### AgileGrid Solutions United States See who AgileGrid Solutions has hired for this role AgileGrid SolutionsUnited States See who AgileGrid Solutions has hired for this role - ### Seniority level Associate - ### Employment type Full-time - ### Industries [...] Desktop Computing Software Products Referrals increase your chances of interviewing at AgileGrid Solutions by 2x See who you know Get notified about new Back End Developer jobs in United States. Sign in to create job alert [...] ## People also viewed ## Similar jobs - Backend Engineer ### Backend Engineer - Software",
       "apply_email": "",
       "source": "LinkedIn job"
     },
@@ -2328,16 +2648,6 @@
       "url": "https://www.linkedin.com/jobs/view/ui-ux-designer-at-x-flow-4501396610",
       "published": "",
       "snippet": "Flexible working hours and remote/office work options. Career growth and professional development opportunities. A fun and inclusive company",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "UI/UX Designer ($150–175/hr)",
-      "company": "Begun",
-      "location": "Washington, DC | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/ui-ux-designer-%24150%E2%80%93175-hr-at-begun-4501068568",
-      "published": "",
-      "snippet": "# UI/UX Designer ($150–175/hr) #### Begun Washington, DC Be among the first 25 applicants See who Begun has hired for this role BegunWashington, DC See who Begun has hired for this role - ### Seniority level Mid-Senior level - ### Employment type Contract - ### Industries Technology, Information and Internet Referrals increase your chances of interviewing at Begun by 2x See who you know Get notified when a new job is posted. [...] ## People also viewed ## Similar jobs - UX Designer ### UX Designer - Digital Product Design Lead ### Digital Product Design Lead - Senior Designer (Remote) ### Seni",
       "apply_email": "",
       "source": "LinkedIn job"
     },
@@ -2688,316 +2998,6 @@
       "url": "https://www.linkedin.com/jobs/view/backend-developer-at-taskverse-4498356073",
       "published": "",
       "snippet": "This fully remote contract work offers scheduling flexibility and paid opportunities to apply software development skills you already use.",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Backend Engineer (Java) - Remote Work",
-      "company": "BairesDev",
-      "location": "Latin America | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/backend-engineer-java-remote-work-at-bairesdev-4499384274",
-      "published": "",
-      "snippet": "# Backend Engineer (Java) - Remote Work #### BairesDev Latin America Be among the first 25 applicants See who BairesDev has hired for this role BairesDevLatin America See who BairesDev has hired for this role - ### Seniority level Mid-Senior level - ### Employment type Full-time - ### Industries [...] Software Development Referrals increase your chances of interviewing at BairesDev by 2x See who you know Get notified about new Back End Developer jobs in Latin America. Sign in to create job alert [...] ## People also viewed ## Similar jobs - Backend Engineer (Java) - Remote Work - Java Develope",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Software Developer Backend - Remote",
-      "company": "YO HR Consultancy",
-      "location": "Germany | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/4493865837",
-      "published": "2026-12-03",
-      "snippet": "# Software Developer Backend - Remote #### YO HR Consultancy Germany See who YO HR Consultancy has hired for this role YO HR ConsultancyGermany See who YO HR Consultancy has hired for this role ## YO HR Consultancy provided pay range This range is provided by YO HR Consultancy. Your actual pay will be based on your skills and experience — talk with your recruiter to learn more. ### Base pay range $50.00/hr - $100.00/hr - ### Seniority level [...] Mid-Senior level - ### Employment type Contract - ### Industries IT Services and IT Consulting Referrals increase your chances of interviewing at YO",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Full Stack Developer - Remote",
-      "company": "Superworq",
-      "location": "United States | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/full-stack-developer-remote-at-superworq-4498719565",
-      "published": "",
-      "snippet": "# Full Stack Developer - Remote ## Sign in to tailor your resume We are seeking a Principal Business Programming Technologist to join the PROsolutions Integrated Applications (PRO-IA) service line within the RTX Enterprise Services team. This role offers challenging assignments designed to develop technical expertise, business acumen, and leadership skills. As a full-stack developer, you will create high-quality, scalable solutions aligned with business objectives, primarily supporting Finance, Operations, and Integrated Supply Chain functions. [...] Qualifications - At least 4 years of experi",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Full Stack .NET Developer (Remote)",
-      "company": "GSK Solutions Inc.",
-      "location": "Remote",
-      "url": "https://www.linkedin.com/jobs/view/full-stack-net-developer-remote-at-gsk-solutions-inc-4499707439",
-      "published": "",
-      "snippet": "Job Title Full Stack .NET Developer (Remote) Location Des Moines, IA Duration 6 Months Interview Type Either Web Cam or In Person Interview",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Remote Full Stack Developer",
-      "company": "Turing",
-      "location": "Remote",
-      "url": "https://www.linkedin.com/jobs/view/remote-full-stack-developer-at-turing-4498391276",
-      "published": "",
-      "snippet": "Apply for Remote Full Stack Developer at Turing in Los Angeles Metropolitan Area. Contract Mid-Senior level role.",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Full-stack Engineer",
-      "company": "AgileGrid Solutions",
-      "location": "Remote",
-      "url": "https://www.linkedin.com/jobs/view/full-stack-engineer-at-agilegrid-solutions-4500872683",
-      "published": "",
-      "snippet": "Full Stack Engineer. Hampton North. United States $145,000 - $165,000 1 day ago. Full Stack Developer - Remote. Full Stack Developer - Remote.",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Full Stack Developer",
-      "company": "Netrolynx AI",
-      "location": "United States | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/full-stack-developer-at-netrolynx-ai-4497471453",
-      "published": "",
-      "snippet": "# Full Stack Developer ## Sign in to tailor your resume - Design, develop, test, and maintain full stack enterprise applications using .NET, React, and Azure technologies. - Build and enhance RESTful APIs and backend services using C# and .NET Core. - Create accessible, responsive, and reusable interfaces with React.js and, where appropriate, Next.js. - Design and deploy cloud-native application components using Azure App Services, Functions, Storage, and related services. [...] ## Similar jobs - Fullstack Engineer - Full Stack Developer - Full Stack Engineer - Full Stack DeveloperWFH/Remote -",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Full Stack Engineer",
-      "company": "Quality Theorem",
-      "location": "Detroit, MI | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/full-stack-engineer-at-quality-theorem-4500859408",
-      "published": "",
-      "snippet": "Full Stack Software Developer - Hybrid OR Remote. Full Stack Software Developer - Hybrid OR Remote. Redfin. Detroit, MI 1 week ago. Full Stack",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Java Full Stack Developer",
-      "company": "No Limit Staffing, Inc.",
-      "location": "",
-      "url": "https://www.linkedin.com/jobs/view/java-full-stack-developer-at-no-limit-staffing-inc-4500894890",
-      "published": "",
-      "snippet": "We are seeking an experienced Java Full Stack Developer with strong hands-on expertise in designing, developing, and maintaining scalable",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Lead Fullstack Developer (Only Local, In-person interview)",
-      "company": "JConnect",
-      "location": "Washington, DC | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/lead-fullstack-developer-only-local-in-person-interview-at-jconnect-4499606571",
-      "published": "",
-      "snippet": "# Lead Fullstack Developer (Only Local, In-person interview) #### JConnect Washington, DC Be among the first 25 applicants See who JConnect has hired for this role JConnectWashington, DC See who JConnect has hired for this role - ### Seniority level Mid-Senior level - ### Employment type Full-time - ### Industries Non-profit Organization Management Referrals increase your chances of interviewing at JConnect by 2x See who you know Get notified when a new job is posted. [...] # People also viewed ## Similar jobs - Founding Full-Stack Engineer ### Founding Full-Stack Engineer - Full Stack Develop",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Full Stack Net Developer",
-      "company": "KriaaNet Inc",
-      "location": "Washington, DC",
-      "url": "https://www.linkedin.com/jobs/view/full-stack-net-developer-at-kriaanet-inc-4499751509",
-      "published": "",
-      "snippet": "Apply for Full Stack Net Developer at KriaaNet Inc in Washington, DC. Full-time Mid-Senior level role. See responsibilities, qualifications",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "React Developer - AI Trainer",
-      "company": "DataAnnotation",
-      "location": "Baltimore, MD",
-      "url": "https://www.linkedin.com/jobs/view/react-developer-ai-trainer-at-dataannotation-4500456983",
-      "published": "",
-      "snippet": "Frontend Engineer | React, TypeScript & AI-Native UI | Remote (US) | $200K - $215K + Equity · Front End Developer · Web Engineer · Web Developer",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Full Stack React Native Developer",
-      "company": "Diverse Lynx",
-      "location": "",
-      "url": "https://www.linkedin.com/jobs/view/full-stack-react-native-developer-at-diverse-lynx-4498368235",
-      "published": "",
-      "snippet": "Join or sign in to find your next job · Design and develop robust mobile applications using React Native. · Build and maintain backend services",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Frontend Developer",
-      "company": "AgileGrid Solutions",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/frontend-developer-at-agilegrid-solutions-4496399102",
-      "published": "",
-      "snippet": "This is a full-time, salaried position that is 100% remote for candidates located anywhere in the continental United States. The annual salary",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Frontend Developer - Mid level (4-5 years ) - 4 months - Immediate - Octopus",
-      "company": "Robusta Technology Group (RTG)",
-      "location": "United States | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/frontend-developer-mid-level-4-5-years-4-months-immediate-octopus-at-robusta-technology-group-rtg-4495730171",
-      "published": "",
-      "snippet": "# Frontend Developer - Mid level (4-5 years ) - 4 months - Immediate - Octopus #### Robusta Technology Group (RTG) United States See who Robusta Technology Group (RTG) has hired for this role Robusta Technology Group (RTG)United States See who Robusta Technology Group (RTG) has hired for this role - ### Seniority level Not Applicable - ### Employment type Full-time - ### Industries [...] Technology, Information and Internet Referrals increase your chances of interviewing at Robusta Technology Group (RTG) by 2x See who you know Get notified when a new job is posted. [...] # People also viewed #",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Frontend Engineer",
-      "company": "Netrolynx AI",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/frontend-engineer-at-netrolynx-ai-4497478292",
-      "published": "",
-      "snippet": "Apply for Frontend Engineer at Netrolynx AI in United States. Full-time Associate role. Frontend UI/UX Developer (Remote Opportunity) Frontend",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "AI Trainer",
-      "company": "DataAnnotation - Frontend Developer jobs",
-      "location": "",
-      "url": "https://www.linkedin.com/jobs/view/frontend-developer-ai-trainer-at-dataannotation-4500463893",
-      "published": "",
-      "snippet": "Apply for Frontend Developer - AI Trainer at DataAnnotation in Rhode Island, United States. Full-time Entry level role.",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Backend Developer - Java, Spring Boot - Remote",
-      "company": "Torentify",
-      "location": "United States | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/backend-developer-java-spring-boot-remote-at-torentify-4489122788",
-      "published": "",
-      "snippet": "Title: Backend Developer - Java, Spring Boot - Remote at Torentify — United States | LinkedIn Jobs",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Back End Developer",
-      "company": "AgileGrid Solutions",
-      "location": "United States | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/back-end-developer-at-agilegrid-solutions-4499856662",
-      "published": "",
-      "snippet": "# Back End Developer The work includes contributing to system design and data architecture, participating in modeling and analysis, and supporting applications used across Medicare, Medicaid, and CMS programs. The position may be performed remotely from anywhere in the United States. The schedule is 40 hours per week, with an annual salary of $127,462. Candidates must be able to obtain and pass a Public Trust background check. Qualifications [...] Benefits This position offers the flexibility of remote work from anywhere in the United States and a stated annual salary of $127,462. Eligible emp",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Rust Architect / Backend Developer (Remote)",
-      "company": "Crewlia",
-      "location": "Remote",
-      "url": "https://www.linkedin.com/jobs/view/rust-architect-backend-developer-remote-at-crewlia-4500282784",
-      "published": "",
-      "snippet": "Join a flexible remote project focused on production Rust, backend systems, and technical evaluation. $150,000 - $225,000 7 months ago",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Mid Level Ruby on Rails Backend Developer (Remote)",
-      "company": "Govcio",
-      "location": "Remote",
-      "url": "https://www.linkedin.com/jobs/view/mid-level-ruby-on-rails-backend-developer-remote-at-govcio-4497836592",
-      "published": "",
-      "snippet": "GovCIO is seeking a mid- to senior-level Ruby on Rails Backend Developer to build, enhance, and maintain backend services for VA.gov.",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Backend API Developer",
-      "company": "Navtech",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/backend-api-developer-at-navtech-4497470705",
-      "published": "",
-      "snippet": "I have an opportunity for a \"Backend API Developer\" - (100% Remote). and I am looking for a candidate who can join Immediately if you are",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Senior Java Back-End Developer (Java 21+ & Spring)",
-      "company": "ITMC Systems, Inc",
-      "location": "United States | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/senior-java-back-end-developer-java-21%2B-spring-at-itmc-systems-inc-4497479636",
-      "published": "2026-12-08",
-      "snippet": "# Senior Java Back-End Developer (Java 21+ & Spring) #### ITMC Systems, Inc United States See who ITMC Systems, Inc has hired for this role ITMC Systems, IncUnited States See who ITMC Systems, Inc has hired for this role Position: Senior Java Back-End Developer Location: Concord, NH (Remote) Employment Type: Full-Time Experience Level: 8+ Years Role Overview & Key Responsibilities: [...] • Build, modernize, and maintain complex enterprise back-end applications using Java 21+ and J2EE/Jakarta EE architecture. • Design and implement scalable RESTful web services, APIs, and enterprise workflows u",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Backend Developer",
-      "company": "TaskVerse",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/backend-developer-at-taskverse-4500067622",
-      "published": "",
-      "snippet": "In this role, you will design, build, and maintain backend systems and APIs that support business applications. You will combine hands-on",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (Colombia)",
-      "company": "Truelogic",
-      "location": "United States | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/senior-back-end-engineer-net-azure-creative-media-social-colombia-at-truelogic-4497478510",
-      "published": "",
-      "snippet": "# Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (Colombia) Information Technology & Services Referrals increase your chances of interviewing at Truelogic by 2x See who you know Get notified about new Back End Developer jobs in United States. Sign in to create job alert [...] # People also viewed ## Similar jobs - Senior Dotnet Developer ### Senior Dotnet Developer - Senior Software Engineer .NET ### Senior Software Engineer .NET - Senior Software Engineer (6063) ### Senior Software Engineer (6063) - Senior Software Engineer ### Senior Software Engineer - Senior Software Engi",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Backend .NET Developer",
-      "company": "System Soft Technologies",
-      "location": "",
-      "url": "https://www.linkedin.com/jobs/view/backend-net-developer-at-system-soft-technologies-4499364009",
-      "published": "",
-      "snippet": "We are seeking skilled .NET Developer with strong experience in Microsoft Azure integration services to design, develop, and maintain scalable,",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Remote Full Stack Developer - Python/Typescript",
-      "company": "Turing",
-      "location": "Dallas-Fort Worth Metroplex | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/remote-full-stack-developer-python-typescript-at-turing-4499096838",
-      "published": "",
-      "snippet": "# Remote Full Stack Developer - Python/Typescript Ideal Background: This role is ideal for engineers who have built production systems at companies like Google, Microsoft, Apple, Amazon, Meta, or similar high-scale engineering organizations. We especially welcome graduates from top computer science programs such as Stanford, MIT, Carnegie Mellon, UC Berkeley, Georgia Tech, and comparable institutions — though exceptional experience and skill always take precedence over pedigree. Project Overview: [...] - Work on AI model training initiatives by curating code examples, building solutions, and c",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Full Stack .NET Developer (Remote)",
-      "company": "GSK Solutions Inc.",
-      "location": "Remote",
-      "url": "https://www.linkedin.com/jobs/view/full-stack-net-developer-remote-at-gsk-solutions-inc-4499348936",
-      "published": "",
-      "snippet": "Job Title Full Stack .NET Developer (Remote) Location Des Moines, IA Duration 6 Months Interview Type Either Web Cam or In Person Interview",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Full Stack Developer - Mobile (React Native)",
-      "company": "Nava Software Solutions",
-      "location": "Remote",
-      "url": "https://www.linkedin.com/jobs/view/full-stack-developer-%E2%80%93-mobile-react-native-at-nava-software-solutions-4500406202",
-      "published": "",
-      "snippet": "Remote Contract Duration : 12+ Months. Primary focus on mobile application development. Strong hands-on React Native experience is required.",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Lead Full Stack Developer",
-      "company": "Innorev Technologies Inc",
-      "location": "United States | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/lead-full-stack-developer-at-innorev-technologies-inc-4497543627",
-      "published": "",
-      "snippet": "# Lead Full Stack Developer #### Innorev Technologies Inc United States See who Innorev Technologies Inc has hired for this role Innorev Technologies IncUnited States See who Innorev Technologies Inc has hired for this role - ### Seniority level Director - ### Employment type Contract - ### Industries [...] IT Services and IT Consulting Referrals increase your chances of interviewing at Innorev Technologies Inc by 2x See who you know Get notified about new Full Stack Engineer jobs in United States. Sign in to create job alert [...] ## People also viewed ## Similar jobs - Lead Full Stack Engine",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Java FullStack Developer",
-      "company": "Precision Technologies",
-      "location": "United States | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/java-fullstack-developer-at-precision-technologies-4499353982",
-      "published": "",
-      "snippet": "# Java FullStack Developer IT Services and IT Consulting Referrals increase your chances of interviewing at Precision Technologies by 2x See who you know Get notified when a new job is posted. [...] ## People also viewed ## Similar jobs - Senior Java Full Stack Developer ### Senior Java Full Stack Developer - Product Engineer – Java Spring Boot w/ Full Stack Option ### Product Engineer – Java Spring Boot w/ Full Stack Option - Full Stack Java/Angular Developer ### Full Stack Java/Angular Developer - Software Engineer ### Software Engineer - Java Programmer/Developer ### Java Programmer/Develop",
       "apply_email": "",
       "source": "LinkedIn job"
     }
