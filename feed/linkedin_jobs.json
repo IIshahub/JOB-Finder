@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T05:49:52+00:00",
+  "updated_at": "2026-12-24T18:37:33+00:00",
   "jobs": [
     {
       "title": "Frontend Developer (React) - Remote Work | REF#290578",
@@ -352,6 +352,16 @@
       "source": "LinkedIn job"
     },
     {
+      "title": "Mern Stack Developer",
+      "company": "TaskVerse",
+      "location": "United States | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/mern-stack-developer-at-taskverse-4501713921",
+      "published": "2026-12-12",
+      "snippet": "# Mern Stack Developer ## Similar jobs - Software Engineer - Full Stack Engineer - Fullstack Engineer - Full Stack Software Developer (Remote locations) - Application Developer - Full Stack Developer (Node.js / TypeScript) - Full Stack Engineer (TypeScript/Node.js/React) - Remote ### Full Stack Engineer (TypeScript/Node.js/React) - Remote BluFeather Solutions United States $60.00 - $65.00 - Full Stack Engineer - [Software Engineer (All Levels)](",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
       "title": "Full Stack Engineer ( Remote - Romania )",
       "company": "Altametrics",
       "location": "United States | LinkedIn Jobs",
@@ -472,16 +482,6 @@
       "source": "LinkedIn job"
     },
     {
-      "title": "Sr .NET Full Stack Developer Remote - (ET & CT Preferred)",
-      "company": "TSI - Transworld Systems Inc.",
-      "location": "Appleton, WI | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/sr-net-full-stack-developer-remote-et-ct-preferred-at-tsi-transworld-systems-inc-4499645030",
-      "published": "2026-12-10",
-      "snippet": "# Sr .NET Full Stack Developer Remote - (ET & CT Preferred) #### TSI - Transworld Systems Inc. Appleton, WI Be among the first 25 applicants See who TSI - Transworld Systems Inc. has hired for this role TSI - Transworld Systems Inc.Appleton, WI See who TSI - Transworld Systems Inc. has hired for this role - ### Seniority level Not Applicable - ### Employment type Full-time - ### Industries [...] Outsourcing and Offshoring Consulting Referrals increase your chances of interviewing at TSI - Transworld Systems Inc. by 2x See who you know Get notified about new Full Stack Engineer jobs in Appleton",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
       "title": "Frontend Developer (React) - Remote Work",
       "company": "BairesDev",
       "location": "Latin America | LinkedIn Jobs",
@@ -578,16 +578,6 @@
       "url": "https://www.linkedin.com/jobs/view/4490685656",
       "published": "2026-11-25",
       "snippet": "# People also viewed ## Similar jobs - Full Stack Developer ### Full Stack Developer - Staff Software Engineer, Frontend ### Staff Software Engineer, Frontend - Frontend Engineer (m/f/d) ### Frontend Engineer (m/f/d) - FrontEnd Developer ### FrontEnd Developer - Desarrollador de front-end ### Desarrollador de front-end - React Developer (90% remoto Madrid) ### React Developer (90% remoto Madrid) - Software Development Engineer- Frontend",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Fullstack React Developer",
-      "company": "Netrolynx AI",
-      "location": "United States | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/fullstack-react-developer-at-netrolynx-ai-4492635773",
-      "published": "2026-11-27",
-      "snippet": "# Fullstack React Developer #### Netrolynx AI United States Be among the first 25 applicants See who Netrolynx AI has hired for this role Netrolynx AIUnited States See who Netrolynx AI has hired for this role About The Company KKR is a collaborative, remote-native organization focused on creating technology that makes everyday experiences more useful, reliable, and accessible. [...] Benefits KKR offers a listed salary range of $67,000 to $99,000 for this mid-level, part-time position. Team members can expect flexible hours, wellness perks, and meaningful career development support. Our remote-",
       "apply_email": "",
       "source": "LinkedIn job"
     },
@@ -902,6 +892,26 @@
       "source": "LinkedIn job"
     },
     {
+      "title": "Sr .NET Full Stack Developer Remote - (ET & CT Preferred)",
+      "company": "TSI - Transworld Systems Inc.",
+      "location": "Appleton, WI | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/sr-net-full-stack-developer-remote-et-ct-preferred-at-tsi-transworld-systems-inc-4499645030",
+      "published": "2026-12-10",
+      "snippet": "# Sr .NET Full Stack Developer Remote - (ET & CT Preferred) #### TSI - Transworld Systems Inc. Appleton, WI Be among the first 25 applicants See who TSI - Transworld Systems Inc. has hired for this role TSI - Transworld Systems Inc.Appleton, WI See who TSI - Transworld Systems Inc. has hired for this role - ### Seniority level Not Applicable - ### Employment type Full-time - ### Industries [...] Outsourcing and Offshoring Consulting Referrals increase your chances of interviewing at TSI - Transworld Systems Inc. by 2x See who you know Get notified about new Full Stack Engineer jobs in Appleton",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Fullstack React Developer",
+      "company": "Netrolynx AI",
+      "location": "United States | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/fullstack-react-developer-at-netrolynx-ai-4492635773",
+      "published": "2026-11-27",
+      "snippet": "# Fullstack React Developer #### Netrolynx AI United States Be among the first 25 applicants See who Netrolynx AI has hired for this role Netrolynx AIUnited States See who Netrolynx AI has hired for this role About The Company KKR is a collaborative, remote-native organization focused on creating technology that makes everyday experiences more useful, reliable, and accessible. [...] Benefits KKR offers a listed salary range of $67,000 to $99,000 for this mid-level, part-time position. Team members can expect flexible hours, wellness perks, and meaningful career development support. Our remote-",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
       "title": "Frontend Software Engineer (React.Js, UX)",
       "company": "Superworq",
       "location": "United States | LinkedIn Jobs",
@@ -1188,16 +1198,6 @@
       "url": "https://www.linkedin.com/jobs/view/backend-developer-intern-at-taskverse-4499213614",
       "published": "2026-12-07",
       "snippet": "# Backend Developer Intern ## Similar jobs - Backend Developer Intern LA (Restaurant OS) — Fully Remote - Software Engineer Internship - Software Engineer Intern - Software Engineer, Backend - Software Development Intern - Junior Backend Engineer - Backend API Engineer - Software Engineer: Backend - [Software Engineer - Intern](",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Mern Stack Developer",
-      "company": "TaskVerse",
-      "location": "United States | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/mern-stack-developer-at-taskverse-4501713921",
-      "published": "2026-12-12",
-      "snippet": "# Mern Stack Developer ## Similar jobs - Software Engineer - Full Stack Engineer - Fullstack Engineer - Full Stack Software Developer (Remote locations) - Application Developer - Full Stack Developer (Node.js / TypeScript) - Full Stack Engineer (TypeScript/Node.js/React) - Remote ### Full Stack Engineer (TypeScript/Node.js/React) - Remote BluFeather Solutions United States $60.00 - $65.00 - Full Stack Engineer - [Software Engineer (All Levels)](",
       "apply_email": "",
       "source": "LinkedIn job"
     },
