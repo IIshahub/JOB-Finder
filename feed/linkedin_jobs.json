@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T05:40:28+00:00",
+  "updated_at": "2026-12-25T18:38:19+00:00",
   "jobs": [
     {
       "title": "Frontend Developer (React) - Remote Work | REF#290578",
@@ -38,6 +38,16 @@
       "url": "https://www.linkedin.com/jobs/view/frontend-developer-react-remote-work-at-bairesdev-4501233317",
       "published": "2026-12-14",
       "snippet": "# Frontend Developer (React) - Remote Work As a Frontend Developer specializing in React, you will build and maintain production-grade web applications using TypeScript and modern hooks. You will be responsible for creating high-performance user interfaces, ensuring a seamless connection between complex business logic and intuitive component-driven design. What You'll Do: \\- Develop and maintain scalable frontend applications using React and TypeScript. [...] \\- Implement responsive and modular UI components using Tailwind or styled-components. \\- Manage complex application state using Redux,",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Frontend Developer -React",
+      "company": "Netrolynx AI",
+      "location": "United States | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/frontend-developer-react-at-netrolynx-ai-4499918307",
+      "published": "2026-12-13",
+      "snippet": "# Frontend Developer -React ## Sign in to tailor your resume This position is with a visual communications company located in St. Paul, Minnesota. About The Role Genesis10 is seeking a React Front-End Developer for a remote, 12+ month W2 contract opportunity. The compensation range is $39.00 to $49.00 per hour, depending on qualifications. In this role, you will build the store profiling experience within an enterprise storefront application. [...] ## Similar jobs - Frontend Engineer, Ads - Web Engineer - Frontend Developer (Remote) - Frontend Developer - Frontend Engineer - Front End Develope",
       "apply_email": "",
       "source": "LinkedIn job"
     },
@@ -98,16 +108,6 @@
       "url": "https://www.linkedin.com/jobs/view/frontend-engineer-react-typescript-ai-native-ui-remote-us-%24200k-%24215k-%2B-equity-at-big-wave-digital-usa-4496905345",
       "published": "2026-12-02",
       "snippet": "# Frontend Engineer / React, TypeScript & AI-Native UI / Remote (US) / $200K - $215K + Equity #### Big Wave Digital - USA United States Over 200 applicants See who Big Wave Digital - USA has hired for this role Big Wave Digital - USAUnited States See who Big Wave Digital - USA has hired for this role [...] # Big Wave Digital - USA provided pay range ## Base pay range Staffing and Recruiting Referrals increase your chances of interviewing at Big Wave Digital - USA by 2x See who you know Get notified about new Frontend Developer jobs in United States. Sign in to create job alert [...] # People a",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Nuxt.js Frontend Developer (Contentful) - Remote Work",
-      "company": "BairesDev",
-      "location": "Latin America | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/nuxt-js-frontend-developer-contentful-remote-work-at-bairesdev-4494936440",
-      "published": "2026-11-25",
-      "snippet": "# Nuxt.js Frontend Developer (Contentful) - Remote Work #### BairesDev Latin America Be among the first 25 applicants See who BairesDev has hired for this role BairesDevLatin America See who BairesDev has hired for this role - ### Seniority level Mid-Senior level - ### Employment type Full-time - ### Industries [...] IT Services and IT Consulting Referrals increase your chances of interviewing at BairesDev by 2x See who you know Get notified about new Frontend Developer jobs in Latin America. Sign in to create job alert [...] # People also viewed ## Similar jobs - Fullstack Engineer ### Fullst",
       "apply_email": "",
       "source": "LinkedIn job"
     },
@@ -187,17 +187,7 @@
       "location": "EMEA | LinkedIn Jobs",
       "url": "https://www.linkedin.com/jobs/view/back-end-developer-at-andela-4494207264",
       "published": "2026-11-27",
-      "snippet": "# Back End Developer ## Join or sign in to save this job At Andela, we're deeply passionate about creating long-lasting and transformative growth opportunities for all - and doing it in an E.P.I.C. way! We're excited to continue building our remote-first team with incredible people like you. After applying for this role, you will join our Andela Community of brilliant technologists by passing a technical screening and live interview. As a community member, you'll have access to a multitude of exclusive technologist roles. [...] - Work setup: Remote. - Time zone: UTC+0, with 8 hours of overlap",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Junior/MidLevel Node Developer - Remote",
-      "company": "INDI Staffing Services",
-      "location": "Latin America | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/junior-midlevel-node-developer-remote-at-indi-staffing-services-4494633895",
-      "published": "2026-11-25",
-      "snippet": "# Junior/MidLevel Node Developer - Remote ## People also viewed ## Similar jobs - Backend Engineer (Node) - Remote Work ### Backend Engineer (Node) - Remote Work - Backend Engineer (Node) - Remote Work ### Backend Engineer (Node) - Remote Work - Node.js Software Engineer - Remote Work ### Node.js Software Engineer - Remote Work - Backend Engineer (Node.js + JavaScript) - Remote Work | REF#298044 ### Backend Engineer (Node.js + JavaScript) - Remote Work | REF#298044 - Ingeniero de Software Node.js Junior - Trabajo Remoto [...] ### Ingeniero de Software Node.js Junior - Trabajo Remoto - Blockcha",
+      "snippet": "# Back End Developer ## Join or sign in to save this job At Andela, we're deeply passionate about creating long-lasting and transformative growth opportunities for all - and doing it in an E.P.I.C. way! We're excited to continue building our remote-first team with incredible people like you. After applying for this role, you will join our Andela Community of brilliant technologists by passing a technical screening and live interview. As a community member, you'll have access to a multitude of exclusive technologist roles. [...] Must have skills - Experience with cloud platforms such as AWS, Az",
       "apply_email": "",
       "source": "LinkedIn job"
     },
@@ -532,16 +522,6 @@
       "source": "LinkedIn job"
     },
     {
-      "title": "Frontend Developer -React",
-      "company": "Netrolynx AI",
-      "location": "United States | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/frontend-developer-react-at-netrolynx-ai-4499918307",
-      "published": "2026-12-13",
-      "snippet": "# Frontend Developer -React ## Sign in to tailor your resume This position is with a visual communications company located in St. Paul, Minnesota. About The Role Genesis10 is seeking a React Front-End Developer for a remote, 12+ month W2 contract opportunity. The compensation range is $39.00 to $49.00 per hour, depending on qualifications. In this role, you will build the store profiling experience within an enterprise storefront application. [...] ## Similar jobs - Frontend Engineer, Ads - Web Engineer - Frontend Developer (Remote) - Frontend Developer - Frontend Engineer - Front End Develope",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
       "title": "Senior React Native / React Developer",
       "company": "Jobgether",
       "location": "United States | LinkedIn Jobs",
@@ -742,6 +722,16 @@
       "source": "LinkedIn job"
     },
     {
+      "title": "Remote Python/Typescript Engineer",
+      "company": "Turing",
+      "location": "San Francisco Bay Area | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/remote-python-typescript-engineer-at-turing-4499310438",
+      "published": "2026-12-09",
+      "snippet": "# Remote Python/Typescript Engineer #### Turing San Francisco Bay Area Be among the first 25 applicants See who Turing has hired for this role TuringSan Francisco Bay Area See who Turing has hired for this role - ### Seniority level Mid-Senior level - ### Employment type Contract - ### Industries [...] ## People also viewed ## Similar jobs - Software Engineer ### Software Engineer - Software Engineer, Data Platforms (Remote) ### Software Engineer, Data Platforms (Remote) - Application Developer ### Application Developer - Software Engineer ### Software Engineer - Software Engineer ### Software",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
       "title": "Senior Python Full Stack Developer",
       "company": "Pyramid Consulting, Inc",
       "location": "McLean, VA | LinkedIn Jobs",
@@ -878,6 +868,36 @@
       "url": "https://www.linkedin.com/jobs/view/ui-ux-designer-at-e-solutions-4496745804",
       "published": "2026-12-01",
       "snippet": "# UI/UX Designer #### E-Solutions United States Over 200 applicants See who E-Solutions has hired for this role E-SolutionsUnited States See who E-Solutions has hired for this role - ### Seniority level Associate - ### Employment type Contract - ### Industries IT Services and IT Consulting Referrals increase your chances of interviewing at E-Solutions by 2x See who you know Get notified about new Interface Specialist jobs in United States. Sign in to create job alert [...] ## People also viewed ## Similar jobs - Product Designer ### Product Designer - Product Designer ### Product Designer - Pr",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Senior Product UI/UX Designer",
+      "company": "Embedding VC",
+      "location": "San Francisco, CA | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/senior-product-ui-ux-designer-at-embedding-vc-4499640405",
+      "published": "2026-12-10",
+      "snippet": "# Senior Product UI/UX Designer ## Join or sign in to save this job Joining our design team means you'll have a direct hand in shaping how millions of people express themselves with AI. If you're excited about creating intuitive, delightful user experiences that make advanced technology feel human and accessible, we'd love to talk. ✨ What You'll Do [...] - Strong background in UX design and product logic—you think in systems, flows, and user journeys. - Ability to translate user research and feedback into clear requirements and intuitive designs. - Experience creating wireframes, prototypes, a",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Nuxt.js Frontend Developer (Contentful) - Remote Work",
+      "company": "BairesDev",
+      "location": "Latin America | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/nuxt-js-frontend-developer-contentful-remote-work-at-bairesdev-4494936440",
+      "published": "2026-11-25",
+      "snippet": "# Nuxt.js Frontend Developer (Contentful) - Remote Work #### BairesDev Latin America Be among the first 25 applicants See who BairesDev has hired for this role BairesDevLatin America See who BairesDev has hired for this role - ### Seniority level Mid-Senior level - ### Employment type Full-time - ### Industries [...] IT Services and IT Consulting Referrals increase your chances of interviewing at BairesDev by 2x See who you know Get notified about new Frontend Developer jobs in Latin America. Sign in to create job alert [...] # People also viewed ## Similar jobs - Fullstack Engineer ### Fullst",
+      "apply_email": "",
+      "source": "LinkedIn job"
+    },
+    {
+      "title": "Junior/MidLevel Node Developer - Remote",
+      "company": "INDI Staffing Services",
+      "location": "Latin America | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/junior-midlevel-node-developer-remote-at-indi-staffing-services-4494633895",
+      "published": "2026-11-25",
+      "snippet": "# Junior/MidLevel Node Developer - Remote ## People also viewed ## Similar jobs - Backend Engineer (Node) - Remote Work ### Backend Engineer (Node) - Remote Work - Backend Engineer (Node) - Remote Work ### Backend Engineer (Node) - Remote Work - Node.js Software Engineer - Remote Work ### Node.js Software Engineer - Remote Work - Backend Engineer (Node.js + JavaScript) - Remote Work | REF#298044 ### Backend Engineer (Node.js + JavaScript) - Remote Work | REF#298044 - Ingeniero de Software Node.js Junior - Trabajo Remoto [...] ### Ingeniero de Software Node.js Junior - Trabajo Remoto - Blockcha",
       "apply_email": "",
       "source": "LinkedIn job"
     },
@@ -1112,32 +1132,12 @@
       "source": "LinkedIn job"
     },
     {
-      "title": "Remote Python/Typescript Engineer",
-      "company": "Turing",
-      "location": "San Francisco Bay Area | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/remote-python-typescript-engineer-at-turing-4499310438",
-      "published": "2026-12-09",
-      "snippet": "# Remote Python/Typescript Engineer #### Turing San Francisco Bay Area Be among the first 25 applicants See who Turing has hired for this role TuringSan Francisco Bay Area See who Turing has hired for this role - ### Seniority level Mid-Senior level - ### Employment type Contract - ### Industries [...] ## People also viewed ## Similar jobs - Software Engineer ### Software Engineer - Software Engineer, Data Platforms (Remote) ### Software Engineer, Data Platforms (Remote) - Application Developer ### Application Developer - Software Engineer ### Software Engineer - Software Engineer ### Software",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
       "title": "User Interface Designer – Gaming",
       "company": "Twine",
       "location": "European Economic Area | LinkedIn Jobs",
       "url": "https://www.linkedin.com/jobs/view/user-interface-designer-%E2%80%93-gaming-at-twine-4496444988",
       "published": "2026-12-07",
       "snippet": "# User Interface Designer – Gaming ## People also viewed ## Similar jobs - UI / Graphic Designer ### UI / Graphic Designer - Design Engineer (m/w/d), Teil- oder Vollzeit, Remote ### Design Engineer (m/w/d), Teil- oder Vollzeit, Remote - UI/UX Artist - Paper.io 2 ### UI/UX Artist - Paper.io 2 - Product Designer at AIOS Medical — Remote, $100-200k/yr inc equity ### Product Designer at AIOS Medical — Remote, $100-200k/yr inc equity - Product Designer, Global [...] ### Product Designer, Global - Product Designer at AIOS Medical — Remote, $100-200k/yr inc equity ### Product Designer at AIOS Medical",
-      "apply_email": "",
-      "source": "LinkedIn job"
-    },
-    {
-      "title": "Senior Product UI/UX Designer",
-      "company": "Embedding VC",
-      "location": "San Francisco, CA | LinkedIn Jobs",
-      "url": "https://www.linkedin.com/jobs/view/senior-product-ui-ux-designer-at-embedding-vc-4499640405",
-      "published": "2026-12-10",
-      "snippet": "# Senior Product UI/UX Designer ## Join or sign in to save this job Joining our design team means you'll have a direct hand in shaping how millions of people express themselves with AI. If you're excited about creating intuitive, delightful user experiences that make advanced technology feel human and accessible, we'd love to talk. ✨ What You'll Do [...] - Strong background in UX design and product logic—you think in systems, flows, and user journeys. - Ability to translate user research and feedback into clear requirements and intuitive designs. - Experience creating wireframes, prototypes, a",
       "apply_email": "",
       "source": "LinkedIn job"
     },
